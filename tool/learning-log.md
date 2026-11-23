@@ -5,3 +5,12 @@ The second thing that i need to learn is file system operations (or fs) this hel
 Event listeners who go wait for some specified event to trigger some code this is useful for buttons and other things which will have to respond to presses fast.
 
 and the final thing is learning how to host the files in a browser and make the files display with html.
+
+
+
+
+
+### lerning log 2 
+
+in this week i mostly learned about JSON.stringify which is a way to take outputs put them in files so that you can store the results for other programs. this would help my freedom project because i need a server side and a clinte side and i need to make sure that the clinte would be able get data from the server.
+
