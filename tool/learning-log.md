@@ -6,11 +6,8 @@ Event listeners who go wait for some specified event to trigger some code this i
 
 and the final thing is learning how to host the files in a browser and make the files display with html.
 
+### lerning log 2
 
+In this week i mostly learned about JSON.stringify which is a way to take outputs put them in files so that you can store the results for other programs. this would help my freedom project because i need a server side and a clinte side and i need to make sure that the clinte would be able get data from the server in large batchs.
 
-
-
-### lerning log 2 
-
-in this week i mostly learned about JSON.stringify which is a way to take outputs put them in files so that you can store the results for other programs. this would help my freedom project because i need a server side and a clinte side and i need to make sure that the clinte would be able get data from the server in large batchs.
-
+I also learned some express and made a simple http requst that fetchs an html file.
