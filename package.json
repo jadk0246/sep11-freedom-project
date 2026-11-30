@@ -19,6 +19,8 @@
   },
   "homepage": "https://github.com/jadk0246/sep11-freedom-project#readme",
   "dependencies": {
-    "express": "^5.3.0"
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-ejs-layouts": "^2.5.1"
   }
 }

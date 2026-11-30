@@ -13,4 +13,33 @@ In this week i mostly learned about JSON.stringify which is a way to take output
 
 I also learned some express and made a simple http requst that fetchs an html file.
 
-learningl
+### lerning log 3 
+
+<h1>SKIPED BECAUSE MISSED DEADLINE</h1>
+
+### lerning log 4
+
+I had skiped the last but thats because i forgot to document what i had learned in that last one. here is the basce jist. i learned that i needed express for http calls which would help be cause doing raw http is <strong>PAINFUL</strong> second i might need somesort of database for the list of files and folders right now i am thinking on eather mongodb or MySQL i will get into these later. 
+
+Right now we need to focas on express and ejs which is the rednerer i would guess is simlier to REACT, exsept in the ejs rednerer the syntax in as in html so we can do dynamic webpages with the syntax of html.
+
+What i have learned from videos is that modern web devlopment has three main parts the command, the view and the model
+
+<h4>Command</h4>
+
+the command is the module that interprits the url that the user sent. so that way the program can ask for what ever it needs from the model. after it has gotten its info from the moddel it send the info the view which would genrate a webpage from the data and send it back to the command. where in that case the command will send that webpage to the user via http. also one thing i forgot to mention is that each module is only given what it needs so we can store file that are sensative but are are needed on server like a key or password.
+
+<h4>The Viwer </h4>
+
+The viwer is the thing that makes webpage and renders what is needed. the viewer we are useing is the ejs which just makes it easer because <strong>I AM NOT LEARNING SOMETHING ELSE</strong> (a bit aggresive but whatever)
+
+<h4>The Model</h4>
+
+The model is the database that stores the info. we keep this seprete so that way the user gets no info that they dont need or should not have. But again i dont know what data base i want to use for right now i wont say much about this. 
+
+### What Have I've Changed About My Program
+
+As you can see the folder full_stack_hell there is a diffrent structer to how i was doing it before which was nothing and me just randomly messing around. The reason this time is diffrent is that i am following totorials and they say this is usual layouts for your files. and have started to use ejs. 
+
+
+
