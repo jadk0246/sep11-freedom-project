@@ -91,9 +91,6 @@ appendToFile();
 
 also you can see at the end there is a line that says `catch(err)` this is a how you can add errors or error correcting to your code because that line is basically saying if the action up top says an error do this which act be useful for retrying actions.
 
-Next on our list of items that i might need is the http method and maybe https if i really need it. which would help with hosting and getting it on a webpage because right now what i have been describing has been purely backend, we need something for the user to interact with and for the program to respond to. 
-
-but this is way passed the 
 
 [Next](entry02.md)
 
