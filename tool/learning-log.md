@@ -42,4 +42,19 @@ The model is the database that stores the info. we keep this seprete so that way
 As you can see the folder full_stack_hell there is a diffrent structer to how i was doing it before which was nothing and me just randomly messing around. The reason this time is diffrent is that i am following totorials and they say this is usual layouts for your files. and have started to use ejs. 
 
 
+### learning log 5
 
+In this one i talk more about databases and how i will be using them. In the last learning log i said that i was conflicted on what database platform i was going to use, and i have disided on SQL which is needed because my files wont be stored in a database its gonna be stored in files that will have to be authnicated to accses some files, for this we will need SQL so that we can authnicate if the UUIDs are correct and that the person trying to acces the file 
+
+<h4>How would we do this</h4>
+
+As i explaned before modren websites are split into three parts that do there own thing. Here the model would hold the files (or at least show the file paths) but also the passwords or IDs that are needed to acces the files. so we should have an easer time with the model side of devlopment.
+
+<h4>using mysql</h4>
+To edit a database you can use the mysql console but this is clunky and doesnt work well when the database needs to change, like when a new user is added this is where sqltools come in they are a way to make SQL scriptble which is needed. the syntax of these are just the commands you would put into the mysql console, simiraler to how bash script are just commands that you can put in the bash console on linux (just a fun fact) which makes easy to use.
+
+<h4>The Meat</h4>
+
+Now we getting into the code that i have changed. first the thing is that i have added a mysql server running in the background. its preety jank in a codespace (i have to type in `sudo service mysql start` every time i reload my codespace) so the setup on a real server might be diffrent so these databases. and the databases arnt stored in a reguler file in your project but insted stored in the mysql application which would (from my understanding) make it harder to hack from the webpage or http requests. 
+
+also in the routes dir of full_stack_hell you will see a new js file which will be our model script which handles which request goes where right now its pretty bare bones and doesnt intract with the main index.js and doesnt change how the webpage you get looks.
