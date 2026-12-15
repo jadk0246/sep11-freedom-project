@@ -58,3 +58,7 @@ To edit a database you can use the mysql console but this is clunky and doesnt w
 Now we getting into the code that i have changed. first the thing is that i have added a mysql server running in the background. its preety jank in a codespace (i have to type in `sudo service mysql start` every time i reload my codespace) so the setup on a real server might be diffrent so these databases. and the databases arnt stored in a reguler file in your project but insted stored in the mysql application which would (from my understanding) make it harder to hack from the webpage or http requests. 
 
 also in the routes dir of full_stack_hell you will see a new js file which will be our model script which handles which request goes where right now its pretty bare bones and doesnt intract with the main index.js and doesnt change how the webpage you get looks.
+
+### learning log 6 
+
+<h1></h1>
