@@ -7,7 +7,7 @@ I said at the beginning of this project that i would be making a google drive co
 
 I might come back to the idea of a google drive copy once i have the general structure of my program down. until then i want to start off small.
 
-<h1> the basic structure of modern websites </h1>
+<h1> The basic structure of modern websites </h1>
 
 while in the old days of the internet you could get by with html and css, and some js. but to make something that save what the user has done, dynamically change to what the user puts in, a true webapp. you need a different structure with most of the code being javascript.
 
